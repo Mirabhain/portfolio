@@ -1,9 +1,212 @@
 <!DOCTYPE html>
-<html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery | Mira Banafee</title><link rel="stylesheet" href="style.css"></head>
-<body ><header><b>MIRA BANAFEE</b><nav></nav></header>
-<div class="scene"><div class="floor"></div><div class="fit"><div class="ring"></div></div></div><div class="track"></div>
-<div class="bar"><a class="btn" href="designs.html">LIST VIEW</a><span>SCROLL UNTUK BERJALAN · KLIK KARYA</span><button class="btn" id="next">NEXT ROOM</button></div>
-<dialog id="view"><img id="big" alt=""><aside><button id="close" aria-label="Tutup">×</button><p id="no"></p><h2 id="name"></h2><dl id="spec"></dl><p id="note"></p><button class="btn" id="full">FULL SCREEN</button><div class="row"><button class="btn" id="prev">SEBELUM</button><button class="btn" id="fwd">SETERUSNYA</button></div></aside></dialog>
-<script src="script.js"></script><script src="works.js"></script><script src="gallery.js"></script>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira Banafee | Graphic Designer &amp; Freelance</title>
+<meta name="description" content="Mira Banafee, graphic designer. Posters, jerseys, marketing design and monthly presentation slides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amarante&family=Pinyon+Script&family=Quicksand:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="logo" href="#top">MB<span>.</span></a>
+  <nav class="menu" aria-label="Main">
+    <a href="#works">Works</a>
+    <a href="#designs">Designs</a>
+    <a href="#experience">Experience</a>
+    <a href="#slides">Slides</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="btn btn-small" href="#hire">Hire me</a>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-text">
+    <p class="eyebrow reveal"> Web Developer &middot; Malaysia</p>
+    <h1 class="title">
+      <span class="line"><span>I'm</span></span>
+      <span class="line"><span>MiraBanafe</span></span>
+    </h1>
+    <p class="lead reveal">Mira Banafee. I’m a student designer and web developer offering resume design services, alongside posters, jerseys and marketing visuals. I create clean, bold and professional designs with a focus on creativity, functionality and visual impact.</p>
+    <div class="hero-cta reveal">
+      <a class="btn" href="#slides">Resume Service</a>
+      <a class="btn btn-ghost" href="#works">View works</a>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="false">
+    <img class="rose" src="img/rose.png" alt="" data-depth="0.12">
+    <div class="portrait tilt" data-tilt>
+      <img src="img/me.jpg" alt="Mira Banafee">
+    </div>
+  </div>
+  <a class="scroll-cue" href="#works" aria-label="Scroll to works"><span></span></a>
+</section>
+
+<!-- WORKS: 3D carousel -->
+<section class="section" id="works">
+  <header class="sec-head reveal">
+    <p class="eyebrow">Selected work</p>
+    <h2>Karya pilihan</h2>
+    <p class="sec-sub">Drag the ring, or use the arrows. Click any piece to open it.</p>
+  </header>
+  <div class="carousel" id="carousel" tabindex="0" aria-label="3D works carousel. Use left and right arrow keys.">
+    <div class="stage">
+      <div class="ring" id="ring"></div>
+    </div>
+    <div class="carousel-ctrl">
+      <button class="round" id="cPrev" aria-label="Previous">&larr;</button>
+      <span id="cCount" class="count"></span>
+      <button class="round" id="cNext" aria-label="Next">&rarr;</button>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGNS: filterable tilt grid -->
+<section class="section" id="designs">
+  <header class="sec-head reveal">
+    <p class="eyebrow">Portfolio</p>
+    <h2>Design work</h2>
+  </header>
+  <div class="tabs reveal" role="tablist" id="tabs">
+    <button class="tab on" data-set="poster" data-n="5" data-label="Poster">Posters</button>
+    <button class="tab" data-set="jersey" data-n="3" data-label="Jersey">Jerseys</button>
+    <button class="tab" data-set="other" data-n="3" data-label="Design">Others</button>
+    <button class="tab" data-set="group" data-n="5" data-label="Foto">Group photos</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <header class="sec-head reveal">
+    <p class="eyebrow">Experience</p>
+    <h2>Graphic Design at Tenten</h2>
+    <p class="sec-sub">Click on the image to reveal another designs</p>
+  </header>
+  <div class="experience-carousel reveal">
+
+  <button class="exp-arrow" id="expPrev" aria-label="Previous products">
+    &larr;
+  </button>
+
+  <div class="experience-track" id="experienceGrid"></div>
+
+  <button class="exp-arrow" id="expNext" aria-label="Next products">
+    &rarr;
+  </button>
+
+</div>
+</section>
+
+<!-- SLIDES: hire -->
+<section class="section section-dark" id="slides">
+  <header class="sec-head reveal">
+  
+ <h2>Resumes that make a lasting first impression</h2>
+<p class="sec-sub">Let your skills and experience stand out with a clean, professional resume design. I help transform your information into a polished resume that presents your strengths with confidence.</p>
+  </header>
+
+  <div class="deck-wrap reveal">
+    <div class="deck" id="deck" aria-live="polite"></div>
+    <div class="deck-ctrl">
+      <button class="round" id="prev" aria-label="Previous slide">&larr;</button>
+      <span id="no" class="count"></span>
+      <button class="round" id="next" aria-label="Next slide">&rarr;</button>
+    </div>
+    <p class="caption" id="cap"></p>
+  </div>
+
+<div class="plans reveal-stagger">
+  <article class="plan">
+    <h3>Basic Resume</h3>
+    <p>A clean and professional resume designed to highlight your skills and experience.</p>
+    <ul>
+      <li>Professional resume layout</li>
+      <li>Clean and modern design</li>
+      <li>PDF delivery</li>
+    </ul>
+    <a class="btn btn-small" href="#hire">Get a Quote</a>
+  </article>
+
+  <article class="plan plan-featured">
+    <span class="badge">Most Popular</span>
+    <h3>Professional Resume</h3>
+    <p>A polished, ATS-friendly resume tailored to help you stand out to employers.</p>
+    <ul>
+      <li>ATS-friendly resume design</li>
+      <li>Content formatting and refinement</li>
+      <li>Editable and PDF formats</li>
+    </ul>
+    <a class="btn btn-small" href="#hire">Get a Quote</a>
+  </article>
+
+  <article class="plan">
+    <h3>Resume + Cover Letter</h3>
+    <p>A complete application package to help you make a strong first impression.</p>
+    <ul>
+      <li>Professional resume design</li>
+      <li>Matching cover letter</li>
+      <li>Editable and PDF formats</li>
+    </ul>
+    <a class="btn btn-small" href="#hire">Get a Quote</a>
+  </article>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <header class="sec-head reveal">
+    <p class="eyebrow">About</p>
+    <h2>About me</h2>
+  </header>
+  <div class="about reveal">
+    <dl>
+      <div><dt>Nama</dt><dd>Siti Nurul Amirah</dd></div>
+      <div><dt>Education level</dt><dd>Degree</dd></div>
+      <div><dt>Field of study</dt><dd>Graphic and Multimedia Software</dd></div>
+      <div><dt>Software</dt><dd>Canva, CapCut, Photoshop</dd></div>
+      <div><dt>Experience</dt><dd>Graphic Designer, Freelancer Web Developer</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- HIRE / CONTACT -->
+<section class="section section-dark cta" id="hire">
+  <p class="eyebrow reveal">Let's work together</p>
+  <h2 class="reveal">Have a project in mind?</h2>
+  <p class="sec-sub reveal">
+    Need a professional resume or beautifully designed presentation?
+    Tell me what you need and let's make it happen.
+  </p>
+  <div class="hero-cta reveal">
+    <a class="btn" id="mailBtn" href="mailto:mirabanafe@gmail.com?subject=Design%20Service%20Enquiry">Email me</a>
+    <a class="btn btn-ghost" href="#slides">Explore services</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>&copy; <span id="yr"></span> Mira Banafee</p>
+  <a href="#top">Back to top &uarr;</a>
+</footer>
+
+<dialog id="lightbox">
+  <button class="lightbox-close"
+          onclick="this.closest('dialog').close()"
+          aria-label="Close">&times;</button>
+
+  <div class="lightbox-gallery"></div>
+</dialog>
+
+<script src="script.js"></script>
+<script src="extras.js"></script>
+</body>
+</html>
