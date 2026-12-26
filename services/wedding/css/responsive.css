@@ -1,0 +1,12 @@
+/* Telefon */
+@media (max-width:600px){
+  .tag{font-size:12px;padding:0 10px}
+  .hint{font-size:12px}
+  h1{font-size:46px}
+  .invite{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+}
+/* Telefon dipusing (landscape) */
+@media (max-height:460px){
+  .hint{display:none}
+  .thanks .script{font-size:40px}
+}

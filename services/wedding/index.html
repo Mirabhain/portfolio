@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jemputan Perkahwinan</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amarante&family=Pinyon+Script&family=Quicksand:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/wedding.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<main id="journey">
+  <div class="stage">
+    <canvas id="scene" aria-label="Pemandangan 3D dari dalam kereta pengantin"></canvas>
+
+    <button class="tag" data-open="mirror">Cermin</button>
+    <button class="tag" data-open="screen">Jemputan</button>
+    <button class="tag" data-open="phone">Lokasi</button>
+    <button class="tag" data-open="card">RSVP</button>
+
+    <p class="hint">Sentuh objek dalam kereta &middot; scroll ke bawah &darr;</p>
+
+    <div class="thanks">
+      <p class="script">Terima kasih</p>
+      <p>kerana meraikan hari bahagia kami</p>
+      <button class="btn" onclick="scrollTo({top:0,behavior:'smooth'})">Kembali ke dalam kereta &uarr;</button>
+    </div>
+
+    <!-- Versi ringan (tanpa 3D) -->
+    <div class="fallback">
+      <p class="script" data-f="names"></p>
+      <p data-f="date"></p>
+      <button class="btn" data-open="mirror">Cermin</button>
+      <button class="btn" data-open="screen">Jemputan</button>
+      <button class="btn" data-open="phone">Lokasi</button>
+      <button class="btn" data-open="card">RSVP</button>
+    </div>
+  </div>
+</main>
+
+<button id="music" class="btn" hidden>&#9834; Lagu</button>
+
+<dialog id="dlg-mirror" class="mirror">
+  <button class="close" aria-label="Tutup">&times;</button>
+  <div class="mirror-frame"><img id="mirrorImg" alt="Pengantin saling berpandangan"></div>
+</dialog>
+
+<dialog id="dlg-screen" class="invite">
+  <button class="close" aria-label="Tutup">&times;</button>
+  <article>
+    <p class="label">Walimatulurus</p>
+    <h1 data-f="names"></h1>
+    <p data-f="intro"></p>
+    <div id="countdown" class="countdown"></div>
+    <h2>Keluarga</h2>
+    <p><strong data-f="brideFull"></strong><br><span data-f="brideParents"></span></p>
+    <p><strong data-f="groomFull"></strong><br><span data-f="groomParents"></span></p>
+    <h2>Majlis</h2>
+    <p><strong data-f="date"></strong><br><span data-f="time"></span></p>
+    <p><strong data-f="venue"></strong><br><span data-f="address"></span></p>
+    <dl id="ceremony"></dl>
+    <div id="photos"></div>
+    <a class="btn maps-link" target="_blank" rel="noopener">Buka Google Maps</a>
+  </article>
+</dialog>
+
+<dialog id="dlg-phone" class="phone">
+  <button class="close" aria-label="Tutup">&times;</button>
+  <svg viewBox="0 0 200 220" role="img" aria-label="Ilustrasi jalan ke majlis">
+    <rect width="200" height="220" fill="#e6ead8"/>
+    <path d="M0 60L200 30M0 130L200 100M40 0L60 220M150 0L160 220" stroke="#fff" stroke-width="9"/>
+    <path d="M55 200C55 150 140 150 135 100S120 70 130 45" fill="none" stroke="#2f6fd0" stroke-width="7" stroke-linecap="round" stroke-dasharray="12 9"/>
+    <circle cx="55" cy="200" r="9" fill="#2f6fd0" stroke="#fff" stroke-width="3"/>
+    <path d="M130 50c-22-22-14-42 0-42s22 20 0 42z" fill="#a83254"/><circle cx="130" cy="23" r="6" fill="#fff"/>
+  </svg>
+  <h2 data-f="venue"></h2>
+  <p data-f="address"></p>
+  <a class="btn maps-link" target="_blank" rel="noopener">Buka Google Maps</a>
+</dialog>
+
+<dialog id="dlg-card" class="rsvp">
+  <button class="close" aria-label="Tutup">&times;</button>
+  <div class="card">
+    <div class="cover" aria-hidden="true"><span class="script">Jemputan</span></div>
+    <form id="rsvpForm">
+      <h2>RSVP</h2>
+      <p data-f="deadline"></p>
+      <label>Nama tetamu<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Kehadiran<select name="attend" id="attend"><option>Hadir</option><option>Tidak hadir</option></select></label>
+      <label id="guestRow">Bilangan tetamu<select name="guests" id="guests"></select></label>
+      <button class="btn" type="submit">Hantar</button>
+      <p id="rsvpMsg" role="status"></p>
+    </form>
+  </div>
+</dialog>
+
+<script src="js/vendor/three.min.js"></script>
+<script src="js/wedding-data.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/interactions.js"></script>
+<script src="js/scroll-animation.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
