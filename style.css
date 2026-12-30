@@ -361,3 +361,27 @@ dialog{overflow:auto}
   .demo-photo .txt p{display:none}
   .demo-photo img{width:auto;height:65%}
 }
+/* ---------- Social links (frontpage) ---------- */
+.socials{display:flex;flex-wrap:wrap;gap:22px;margin-top:26px}
+.socials a{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;color:var(--maroon)}
+.socials i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--maroon);transition:transform .3s var(--ease),background .3s}
+.socials svg{width:22px;height:22px;fill:var(--pink)}
+.socials a:hover i{transform:translateY(-4px);background:var(--olive-d)}
+
+/* ---------- Projects page ---------- */
+.projects{min-height:100vh;padding-top:140px}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px;max-width:1150px;margin:0 auto}
+.proj{background:rgba(247,241,230,.06);border:1px solid rgba(232,180,184,.25);border-radius:var(--radius);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.proj:hover,.proj:focus-within{transform:translateY(-8px);box-shadow:0 30px 50px -25px #000}
+.proj-media{position:relative;overflow:hidden;height:380px;background:#2a0809}
+.proj-media>img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.proj:hover .proj-media>img{transform:scale(1.08)}
+.proj-info{position:absolute;inset:0;overflow-y:auto;padding:24px;background:rgba(74,15,18,.94);color:var(--pink);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s var(--ease)}
+.proj:hover .proj-info,.proj:focus-within .proj-info{opacity:1;transform:none}
+.proj-info ul{margin:10px 0 16px 18px;display:grid;gap:6px}
+.shots{display:flex;flex-wrap:wrap;gap:8px}
+.shots img{width:84px;height:56px;object-fit:cover;border-radius:8px;border:2px solid var(--blush)}
+.proj-body{padding:20px 22px 24px}
+.proj-body h3{color:var(--pink);margin-bottom:6px}
+.proj-body p{color:var(--blush)}
+.proj-body .btn{margin-top:14px;background:var(--pink);color:var(--maroon-d);border-color:var(--pink)}
