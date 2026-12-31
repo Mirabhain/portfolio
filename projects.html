@@ -24,35 +24,17 @@
     <p class="sec-sub">Hover (or tap) a picture to see what it does.</p>
   </header>
 
-  <div class="proj-grid">
-  <!-- Satu blok article = satu sistem. Copy satu blok untuk tambah. -->
-    <article class="proj">
-      <div class="proj-media" tabindex="0">
-        <img src="img/projects/diet-1.png" alt="Personalised Dietary App for NCD Patients" onerror="this.style.visibility='hidden'">
-        <span class="ribbon">Ongoing project</span>
-        <div class="proj-info">
-          <strong>Functions</strong>
-          <ul>
-            <li>Recognises Malaysian food in real time (YOLOv8)</li>
-            <li>Dataset of 1,000 images across 5 local food classes</li>
-            <li>Nutrient risk scoring for diabetes, hypertension, obesity, hypercholesterolemia and heart failure</li>
-            <li>Personalised dietary recommendations</li>
-          </ul>
-          <div class="shots">
-            <a href="img/projects/diet-1.png" target="_blank"><img src="img/projects/diet-1.png" alt="Personalised Dietary App for NCD Patients screenshot 1" onerror="this.parentNode.remove()"></a>
-            <a href="img/projects/diet-2.png" target="_blank"><img src="img/projects/diet-2.png" alt="Personalised Dietary App for NCD Patients screenshot 2" onerror="this.parentNode.remove()"></a>
-            <a href="img/projects/diet-3.png" target="_blank"><img src="img/projects/diet-3.png" alt="Personalised Dietary App for NCD Patients screenshot 3" onerror="this.parentNode.remove()"></a>
-          </div>
-        </div>
-      </div>
-      <div class="proj-body">
-        <h3>Personalised Dietary App for NCD Patients</h3>
-        <p><small>Final Year Project · April 2026 – Present</small></p>
-        <p>AI-powered dietary recommendation mobile app for non-communicable disease patients.</p>
-        <p><small>YOLOv8, Flutter</small></p>
-      </div>
-    </article>
+  <nav class="proj-nav" aria-label="Project categories">
+    <a href="#web">Websites</a>
+    <a href="#apps">Mobile applications</a>
+    <a href="#powerbi">Power BI</a>
+    <a href="#other">Other projects</a>
+  </nav>
 
+  <!-- Satu blok article = satu sistem. Letak dalam kumpulan yang betul. -->
+  <div class="proj-group" id="web">
+  <h3 class="group-title">Websites</h3>
+  <div class="proj-grid">
     <article class="proj">
       <div class="proj-media" tabindex="0">
         <img src="img/projects/vendor-1.png" alt="Vendor &amp; Procurement Management System" onerror="this.style.visibility='hidden'">
@@ -79,7 +61,7 @@
       </div>
     </article>
 
-    <article class="proj">
+    <article class="proj hack">
       <div class="proj-media" tabindex="0">
         <img src="img/projects/verde-1.png" alt="VerdeAI: Agricultural Assistant" onerror="this.style.visibility='hidden'">
         <div class="proj-info">
@@ -98,6 +80,7 @@
         </div>
       </div>
       <div class="proj-body">
+        <span class="hack-tag">&#9733; Hackathon</span>
         <h3>VerdeAI: Agricultural Assistant</h3>
         <p><small>NASA Space Apps Challenge · November 2026</small></p>
         <a class="btn btn-small" href="https://verdeai-x3ls.onrender.com/" target="_blank" rel="noopener">View website</a>
@@ -132,8 +115,40 @@
         <p><small>My role: Main developer<br>Team: Raden Salma Humaira (UI designer), Uthayadarshni (dataset and R&amp;D)</small></p>
       </div>
     </article>
+  </div>
+  </div>
 
+  <div class="proj-group" id="apps">
+  <h3 class="group-title">Mobile applications</h3>
+  <div class="proj-grid">
     <article class="proj">
+      <div class="proj-media" tabindex="0">
+        <img src="img/projects/diet-1.png" alt="Personalised Dietary App for NCD Patients" onerror="this.style.visibility='hidden'">
+        <span class="ribbon">Ongoing project</span>
+        <div class="proj-info">
+          <strong>Functions</strong>
+          <ul>
+            <li>Recognises Malaysian food in real time (YOLOv8)</li>
+            <li>Dataset of 1,000 images across 5 local food classes</li>
+            <li>Nutrient risk scoring for diabetes, hypertension, obesity, hypercholesterolemia and heart failure</li>
+            <li>Personalised dietary recommendations</li>
+          </ul>
+          <div class="shots">
+            <a href="img/projects/diet-1.png" target="_blank"><img src="img/projects/diet-1.png" alt="Personalised Dietary App for NCD Patients screenshot 1" onerror="this.parentNode.remove()"></a>
+            <a href="img/projects/diet-2.png" target="_blank"><img src="img/projects/diet-2.png" alt="Personalised Dietary App for NCD Patients screenshot 2" onerror="this.parentNode.remove()"></a>
+            <a href="img/projects/diet-3.png" target="_blank"><img src="img/projects/diet-3.png" alt="Personalised Dietary App for NCD Patients screenshot 3" onerror="this.parentNode.remove()"></a>
+          </div>
+        </div>
+      </div>
+      <div class="proj-body">
+        <h3>Personalised Dietary App for NCD Patients</h3>
+        <p><small>Final Year Project · April 2026 – Present</small></p>
+        <p>AI-powered dietary recommendation mobile app for non-communicable disease patients.</p>
+        <p><small>YOLOv8, Flutter</small></p>
+      </div>
+    </article>
+
+    <article class="proj hack">
       <div class="proj-media" tabindex="0">
         <img src="img/projects/overflow-1.png" alt="OverflowAI" onerror="this.style.visibility='hidden'">
         <div class="proj-info">
@@ -151,6 +166,7 @@
         </div>
       </div>
       <div class="proj-body">
+        <span class="hack-tag">&#9733; Hackathon</span>
         <h3>OverflowAI</h3>
         <p><small>KitaHack Hackathon · March 2026</small></p>
         <p>Flood monitoring mobile app.</p>
@@ -159,7 +175,7 @@
       </div>
     </article>
 
-    <article class="proj">
+    <article class="proj hack">
       <div class="proj-media" tabindex="0">
         <img src="img/projects/erakyat-1.png" alt="E Rakyat ID" onerror="this.style.visibility='hidden'">
         <div class="proj-info">
@@ -177,6 +193,7 @@
         </div>
       </div>
       <div class="proj-body">
+        <span class="hack-tag">&#9733; Hackathon</span>
         <h3>E Rakyat ID</h3>
         <p><small>Digital ID Hackathon · January 2026</small></p>
         <p>Digital identity application, built as a team.</p>
@@ -209,7 +226,12 @@
         <p><small>Flutter, Supabase, PostgreSQL</small></p>
       </div>
     </article>
+  </div>
+  </div>
 
+  <div class="proj-group" id="powerbi">
+  <h3 class="group-title">Power BI</h3>
+  <div class="proj-grid">
     <article class="proj">
       <div class="proj-media" tabindex="0">
         <img src="img/projects/powerbi-1.png" alt="Global Food Insecurity Dashboard" onerror="this.style.visibility='hidden'">
@@ -232,7 +254,12 @@
         <p><small>Power BI</small></p>
       </div>
     </article>
+  </div>
+  </div>
 
+  <div class="proj-group" id="other">
+  <h3 class="group-title">Other projects</h3>
+  <div class="proj-grid">
     <article class="proj">
       <div class="proj-media" tabindex="0">
         <img src="img/projects/snappic-1.png" alt="SnapPic" onerror="this.style.visibility='hidden'">
@@ -255,6 +282,8 @@
       </div>
     </article>
   </div>
+  </div>
+
 </section>
 </main>
 </body>
