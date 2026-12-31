@@ -424,3 +424,5 @@ dialog{overflow:auto}
 .proj-group .proj-grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
 .proj.hack{border:3px solid #e9b949;box-shadow:0 0 28px -6px rgba(233,185,73,.55)}
 .hack-tag{display:inline-block;background:#e9b949;color:var(--maroon-d);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.proj-body .btn{margin-right:8px}
+.proj.wide .proj-media>img{object-fit:contain;background:var(--cream)}
