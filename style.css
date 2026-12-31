@@ -414,3 +414,13 @@ dialog{overflow:auto}
 
 /* Ongoing ribbon across the picture */
 .ribbon{position:absolute;left:-15%;width:130%;top:44%;rotate:-18deg;padding:12px 0;text-align:center;background:var(--olive);color:#fff;font-weight:700;letter-spacing:.2em;text-transform:uppercase;box-shadow:0 10px 24px rgba(0,0,0,.45);pointer-events:none}
+
+/* ---------- Project categories ---------- */
+.proj-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:20px}
+.proj-nav a{border:2px solid var(--pink);border-radius:999px;padding:9px 20px;font-weight:700;text-decoration:none}
+.proj-nav a:hover{background:var(--pink);color:var(--maroon-d)}
+.proj-group{max-width:1150px;margin:0 auto;padding-top:56px;scroll-margin-top:60px}
+.section-dark .group-title{color:var(--pink);margin-bottom:24px;padding-bottom:10px;border-bottom:1px solid rgba(232,180,184,.3)}
+.proj-group .proj-grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.proj.hack{border:3px solid #e9b949;box-shadow:0 0 28px -6px rgba(233,185,73,.55)}
+.hack-tag{display:inline-block;background:#e9b949;color:var(--maroon-d);font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:10px}
